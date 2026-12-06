@@ -1,7 +1,11 @@
 @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css");
 body {
-    background-color: rgb(40, 40, 40);
+    visibility: hidden;
+    background-color: rgba(35, 35, 35);
     min-width: 700px;
+}
+.btn-dropdown{
+    pointer-events:none;filter:none;opacity:.65
 }
 .selectable-text {
     cursor: copy;
@@ -34,4 +38,10 @@ body {
     right: 2%;
     display: none;
     /* cursor: ; */
+}
+.draft-label {
+    max-width: 150px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
